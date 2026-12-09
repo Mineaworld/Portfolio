@@ -31,11 +31,6 @@ export function Hero() {
                 <Button asChild>
                   <Link href="#contact">Get in touch</Link>
                 </Button>
-                <Button variant="outline" asChild>
-                  <a href="/Resume/Dy_Minea_CV.pdf" target="_blank" rel="noopener noreferrer">
-                    View resume
-                  </a>
-                </Button>
               </div>
 
               <SocialIcons />
